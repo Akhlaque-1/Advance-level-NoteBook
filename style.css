@@ -1,0 +1,41 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body { font-family: Arial, sans-serif; transition: background-color 0.4s ease, color 0.4s ease; }
+
+/* Card and notes */
+.note-card {
+  border-left: 5px solid #0d6efd;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  animation: popIn 0.4s ease;
+  cursor: grab;
+}
+
+.note-card:hover { transform: scale(1.03); }
+
+.dark-mode { background-color: #1e1e1e !important; color: white !important; }
+
+.dark-card { background-color: #2c2c2c !important; color: white !important; }
+
+/* Animations */
+@keyframes popIn {
+  0% { opacity:0; transform: translateY(20px) scale(0.95);}
+  100% { opacity:1; transform: translateY(0) scale(1);}
+}
+
+@keyframes fadeOut {
+  0% { opacity:1; transform: scale(1);}
+  100% { opacity:0; transform: scale(0.5);}
+}
+
+.delete-anim { animation: fadeOut 0.3s ease forwards; }
+
+/* Category colors */
+.badge-General { background-color: #6c757d; }
+.badge-Work { background-color: #0d6efd; }
+.badge-Study { background-color: #198754; }
+.badge-Personal { background-color: #ffc107; }
+.badge-Ideas { background-color: #dc3545; }
+
+/* Dragging effect */
+.dragging { opacity: 0.5; }
